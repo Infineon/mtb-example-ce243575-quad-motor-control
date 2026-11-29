@@ -1,0 +1,11 @@
+# Documentation
+images
+
+# Exports, Project settings
+.mtbLaunchConfigs
+.settings
+.vscode
+
+# Imported oscilloscope config template; app-owned copy is in oscilloscope/
+imports/mtb-oscilloscope/mtb_oscilloscope_cfg.h
+
